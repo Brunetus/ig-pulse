@@ -185,7 +185,7 @@ trending-track suggestion honouring the last-5 rule in
 ### Step 6 — Fresh-eyes QA (no PASS, no outbox)
 
 Spawn a NEW independent agent with zero context on how the piece was cut
-(Task/Agent tool, model: opus). Hand it: the output file, frame strips +
+(Task/Agent tool, model: fable). Hand it: the output file, frame strips +
 stills, the beat map from step 2, reference-clip strips, and ALL the
 guards from this file (guard 4 list verbatim, plus: zero frames of the
 reference clip may appear — compare visually; provenance: every segment
